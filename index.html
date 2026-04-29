@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heba Abdelhalim | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#home" class="brand">Heba Portfolio</a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle interactive" aria-label="Toggle dark and light mode">
+      <i class="fa-solid fa-moon"></i>
+      <span>Dark</span>
+    </button>
+  </header>
+
+  <main>
+    <section id="home" class="section home-section reveal">
+      <div class="home-content">
+        <p class="intro-text">Hi, I'm</p>
+        <h1>Heba Abdelhalim</h1>
+        <h2>I'm a: <span>Flutter Developer</span></h2>
+        <div class="home-actions">
+          <a href="#" class="btn interactive">Download CV</a>
+          <a href="#projects" class="btn interactive btn-alt">View Projects</a>
+        </div>
+      </div>
+      <div class="home-image-wrap interactive">
+        <img src="assets/image1.jpeg" alt="Heba Abdelhalim portrait">
+      </div>
+    </section>
+
+    <section id="about" class="section reveal section-card">
+      <h2 class="section-title">About Me</h2>
+      <div class="centered-container">
+        <p>Hi, I'm Heba Abdelhalim</p>
+        <p>Flutter Developer | State Management (Cubit/Bloc) &amp; Dio Specialist</p>
+        <p>Building scalable, production-ready apps with clean architecture. I handle complex API integrations, error states, and real-time UI updates with precision.</p>
+      </div>
+    </section>
+
+    <section id="education" class="section reveal section-card">
+      <h2 class="section-title">Education</h2>
+      <div class="centered-container">
+        <i class="fa-solid fa-graduation-cap edu-icon interactive" aria-hidden="true"></i>
+        <div class="education-summary">
+          <p>Bachelor's Degree in Computer Science</p>
+          <p>Faculty of Science</p>
+          <p>Grade: Very Good</p>
+        </div>
+        <ul class="education-list">
+          <li><i class="fa-solid fa-book"></i> Strong foundation in software engineering principles.</li>
+          <li><i class="fa-solid fa-code"></i> Built academic and practical coding projects.</li>
+          <li><i class="fa-solid fa-users"></i> Collaborated effectively in team-based assignments.</li>
+          <li><i class="fa-solid fa-lightbulb"></i> Focused on problem solving and clean architecture.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal section-card">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-item interactive"><i class="fa-solid fa-code"></i><span>Dart</span></article>
+        <article class="skill-item interactive"><i class="fa-brands fa-flutter"></i><span>Flutter</span></article>
+        <article class="skill-item interactive"><i class="fa-brands fa-github"></i><span>GitHub</span></article>
+        <article class="skill-item interactive"><i class="fa-solid fa-fire"></i><span>Firebase</span></article>
+        <article class="skill-item interactive"><i class="fa-brands fa-python"></i><span>Python</span></article>
+        <article class="skill-item interactive"><i class="fa-solid fa-laptop-code"></i><span>C++</span></article>
+        <article class="skill-item interactive"><i class="fa-solid fa-puzzle-piece"></i><span>Problem Solving</span></article>
+        <article class="skill-item interactive"><i class="fa-solid fa-cubes"></i><span>OOP</span></article>
+        <article class="skill-item interactive"><i class="fa-solid fa-pen-ruler"></i><span>Graphic Design</span></article>
+        <article class="skill-item interactive"><i class="fa-solid fa-plug-circle-bolt"></i><span>API</span></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal section-card">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card interactive">
+          <img src="assets/image2.jpeg" alt="E-commerce App preview">
+          <h3>E-commerce App</h3>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">API</span>
+          </div>
+          <p>Full-featured e-commerce application with authentication, product catalog, shopping cart, and order tracking functionality.</p>
+          <a href="https://github.com/hheba-1303/e_commerce_shop.git" target="_blank" rel="noopener noreferrer" class="btn interactive">GitHub</a>
+        </article>
+
+        <article class="project-card interactive">
+          <img src="assets/image3.png" alt="To-Do App preview">
+          <h3>To-Do App</h3>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Bloc</span>
+            <span class="tag">API</span>
+          </div>
+          <p>Task management application with add/edit/delete functionality, date filtering, and clean UI using BLoC pattern.</p>
+          <a href="https://github.com/hheba-1303/To_Do-Application.git" target="_blank" rel="noopener noreferrer" class="btn interactive">GitHub</a>
+        </article>
+
+        <article class="project-card interactive">
+          <img src="assets/image4.avif" alt="News App preview">
+          <h3>News App</h3>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Bloc</span>
+            <span class="tag">API</span>
+          </div>
+          <p>News app with API integration, category selection, search, simple UI using BLoC.</p>
+          <a href="https://github.com/hheba-1303/NEWS_APPLICATION.git" target="_blank" rel="noopener noreferrer" class="btn interactive">GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="feedback" class="section reveal section-card">
+      <h2 class="section-title">Feedback</h2>
+      <div class="feedback-scroll">
+        <article class="feedback-card interactive">
+          <img src="assets/image5.webp" alt="Feedback avatar A">
+          <h3>Sarah A.</h3>
+          <p class="rating">★★★★★</p>
+          <p>Outstanding communication and quality.<br>Every task was delivered on time.</p>
+        </article>
+        <article class="feedback-card interactive">
+          <img src="assets/image6.jpg" alt="Feedback avatar B">
+          <h3>Omar K.</h3>
+          <p class="rating">★★★★★</p>
+          <p>Very professional Flutter developer.<br>Clean code and smart architecture.</p>
+        </article>
+        <article class="feedback-card interactive">
+          <img src="assets/image7.jpg" alt="Feedback avatar C">
+          <h3>Mona R.</h3>
+          <p class="rating">★★★★★</p>
+          <p>Excellent API handling and state management.<br>Fast and reliable execution.</p>
+        </article>
+        <article class="feedback-card interactive">
+          <img src="assets/image8.jpg" alt="Feedback avatar D">
+          <h3>Adam N.</h3>
+          <p class="rating">★★★★☆</p>
+          <p>Great design sense and structure.<br>Easy collaboration and clear updates.</p>
+        </article>
+        <article class="feedback-card interactive">
+          <img src="assets/image9.png" alt="Feedback avatar E">
+          <h3>Lina M.</h3>
+          <p class="rating">★★★★☆</p>
+          <p>Delivered polished app screens quickly.<br>Handled edge cases very well.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal section-card">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-stack">
+        <article class="contact-item interactive">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email</h3>
+          <a class="btn interactive btn-alt" href="mailto:heba@example.com">Email Me</a>
+        </article>
+        <article class="contact-item interactive">
+          <i class="fa-brands fa-whatsapp"></i>
+          <h3>Phone / WhatsApp</h3>
+          <a class="btn interactive btn-alt" href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer">Chat Me</a>
+        </article>
+        <article class="contact-item interactive">
+          <i class="fa-brands fa-linkedin"></i>
+          <h3>LinkedIn</h3>
+          <a class="btn interactive btn-alt" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        </article>
+        <article class="contact-item interactive">
+          <i class="fa-brands fa-github"></i>
+          <h3>GitHub</h3>
+          <a class="btn interactive btn-alt" href="https://github.com/hheba-1303" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
